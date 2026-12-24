@@ -217,6 +217,7 @@ function initContactConfig() {
   const emailText = document.getElementById("contact-email-text");
   const footerWaLink = document.getElementById("footer-whatsapp-link");
   const footerIgLink = document.getElementById("footer-instagram-link");
+  const floatingWaBtn = document.getElementById("floating-whatsapp-btn");
   const placeholderNotice = document.getElementById("placeholder-config-notice");
 
   const defaultWaUrl = buildWhatsAppUrl(
@@ -239,6 +240,7 @@ function initContactConfig() {
   if (waLink) waLink.href = defaultWaUrl;
   if (waText) waText.textContent = waDisplay;
   if (footerWaLink) footerWaLink.href = defaultWaUrl;
+  if (floatingWaBtn) floatingWaBtn.href = defaultWaUrl;
 
   if (igLink) igLink.href = SITE_CONFIG.instagramUrl;
   if (igText) igText.textContent = igDisplay;
