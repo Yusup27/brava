@@ -10,9 +10,9 @@
  */
 const SITE_CONFIG = {
   brandName: "Bravo Handle",
-  whatsappNumber: "628XXXXXXXXXX", // Placeholder: ganti dengan nomor WhatsApp bisnis asli
-  instagramUrl: "https://instagram.com/yourusername", // Placeholder: ganti dengan URL Instagram asli
-  email: "hello@example.com", // Placeholder: ganti dengan email bisnis asli
+  whatsappNumber: "6289629892369",
+  instagramUrl: "https://instagram.com/brava.handle",
+  email: "bravahandle@gmail.com",
 };
 
 /**
