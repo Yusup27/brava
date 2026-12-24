@@ -38,10 +38,10 @@
     }
   </script>
 
-  <!-- Google Fonts: Plus Jakarta Sans -->
+  <!-- Google Fonts: Plus Jakarta Sans + Instrument Serif -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet" />
 
   <!-- Tailwind CSS CDN -->
@@ -61,6 +61,7 @@
           },
           fontFamily: {
             sans: ['Plus Jakarta Sans', 'system-ui', '-apple-system', 'sans-serif'],
+            serif: ['Instrument Serif', 'Georgia', 'serif'],
           },
         },
       },
@@ -146,17 +147,18 @@
   <main id="main-content">
 
     <!-- 2. Hero Section -->
-    <section id="home" class="border-b border-border-subtle/70 py-14 sm:py-20 lg:py-24">
-      <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8">
+    <section id="home" class="hero-glow relative border-b border-border-subtle/80 py-16 sm:py-22 lg:py-28">
+      <div class="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:gap-14 lg:px-8">
         <div class="lg:col-span-6">
           <span
-            class="inline-flex items-center gap-2 rounded-full border border-border-subtle bg-beige/70 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-muted">
+            class="inline-flex items-center gap-2 rounded-full border border-border-subtle bg-white/90 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-muted shadow-sm">
             <span class="h-2 w-2 rounded-full bg-terracotta" aria-hidden="true"></span>
             Social Media Management untuk UMKM
           </span>
           <h1
-            class="mt-5 text-3xl font-extrabold tracking-tight text-charcoal sm:text-4xl lg:text-5xl lg:leading-[1.12]">
-            Your Brand Deserves a Better Digital Presence.
+            class="mt-6 text-4xl font-extrabold tracking-tight text-charcoal sm:text-5xl lg:text-[3.35rem] lg:leading-[1.08]">
+            Your Brand Deserves a
+            <span class="font-serif text-[1.08em] font-normal italic text-terracotta">Better Digital Presence.</span>
           </h1>
           <p class="mt-5 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
             We help small businesses build a stronger online presence through creative content, strategic planning, and
@@ -164,24 +166,45 @@
           </p>
           <div class="mt-8 flex flex-col gap-3.5 sm:flex-row sm:items-center">
             <a href="#services"
-              class="inline-flex items-center justify-center rounded-full bg-terracotta px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-terracotta-dark active:scale-[0.99]">
+              class="inline-flex items-center justify-center gap-2 rounded-full bg-terracotta px-7 py-3.5 text-sm font-semibold text-white shadow-sm transition-all hover:-translate-y-0.5 hover:bg-terracotta-dark hover:shadow-md active:translate-y-0">
               Explore Our Services
+              <span aria-hidden="true">&rarr;</span>
             </a>
             <a href="#packages"
-              class="inline-flex items-center justify-center rounded-full border border-charcoal/20 bg-white px-6 py-3.5 text-sm font-semibold text-charcoal transition-colors hover:border-charcoal hover:bg-beige active:scale-[0.99]">
+              class="inline-flex items-center justify-center rounded-full border border-charcoal/20 bg-white px-7 py-3.5 text-sm font-semibold text-charcoal shadow-sm transition-all hover:-translate-y-0.5 hover:border-charcoal hover:bg-beige active:translate-y-0">
               View Our Packages
             </a>
           </div>
-          <p class="mt-6 text-xs font-medium text-muted">
-            Your Brand, Our Handle. — Partner kreatif pengelolaan media sosial untuk bisnis lokal &amp; UMKM.
-          </p>
+          <div class="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-border-subtle/80 pt-5 text-xs font-medium text-muted">
+            <span class="inline-flex items-center gap-1.5">
+              <span class="h-1.5 w-1.5 rounded-full bg-terracotta" aria-hidden="true"></span>
+              Khusus Bisnis &amp; UMKM
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <span class="h-1.5 w-1.5 rounded-full bg-terracotta" aria-hidden="true"></span>
+              Paket Bulanan Transparan
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <span class="h-1.5 w-1.5 rounded-full bg-terracotta" aria-hidden="true"></span>
+              Your Brand, Our Handle.
+            </span>
+          </div>
         </div>
 
-        <div class="lg:col-span-6">
-          <div class="rounded-3xl border border-border-subtle bg-beige/60 p-3 shadow-sm sm:p-4">
+        <div class="relative lg:col-span-6">
+          <div class="rounded-[2rem] border border-border-subtle bg-white/80 p-3 shadow-lg backdrop-blur-sm sm:p-4">
             <img src="assets/images/hero-mockup.svg"
               alt="Ilustrasi editorial mockup perencanaan konten dan desain feed media sosial UMKM oleh Bravo Handle"
               class="h-auto w-full rounded-2xl" width="640" height="520" />
+          </div>
+          <div
+            class="mt-4 inline-flex items-center gap-3 rounded-2xl border border-border-subtle bg-white px-4 py-2.5 shadow-md sm:absolute sm:-bottom-4 sm:left-6 sm:mt-0">
+            <img src="assets/logo/brava-handle-logo.png" alt="Logo brava.handle"
+              class="h-8 w-8 rounded-full border border-border-subtle object-cover" width="32" height="32" />
+            <div>
+              <p class="text-xs font-bold text-charcoal">brava.handle</p>
+              <p class="text-[11px] text-muted">Creative Digital Partner</p>
+            </div>
           </div>
         </div>
       </div>
@@ -258,7 +281,7 @@
     </section>
 
     <!-- 4. Services Section -->
-    <section id="services" class="border-y border-border-subtle/80 bg-beige/45 py-16 sm:py-20 lg:py-24">
+    <section id="services" class="editorial-dots border-y border-border-subtle/80 bg-beige/55 py-16 sm:py-20 lg:py-24">
       <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div class="reveal max-w-2xl">
           <p class="text-xs font-bold uppercase tracking-widest text-terracotta">Services</p>
@@ -576,37 +599,38 @@
           </p>
         </div>
 
-        <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          <article class="reveal rounded-2xl border border-white/15 bg-white/5 p-6">
+        <div class="relative mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="pointer-events-none absolute left-10 right-10 top-10 hidden h-px bg-white/15 lg:block" aria-hidden="true"></div>
+          <article class="reveal relative rounded-2xl border border-white/15 bg-white/5 p-6 backdrop-blur-sm transition-colors hover:border-terracotta/60">
             <span
-              class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-terracotta text-sm font-bold text-white">1</span>
+              class="relative z-10 inline-flex h-9 w-9 items-center justify-center rounded-full bg-terracotta text-sm font-bold text-white shadow-sm">1</span>
             <h3 class="mt-4 text-lg font-bold text-cream">Consultation</h3>
             <p class="mt-2 text-sm leading-relaxed text-cream/75">
               Memahami kebutuhan, tujuan, dan karakter bisnis klien.
             </p>
           </article>
 
-          <article class="reveal rounded-2xl border border-white/15 bg-white/5 p-6">
+          <article class="reveal relative rounded-2xl border border-white/15 bg-white/5 p-6 backdrop-blur-sm transition-colors hover:border-terracotta/60">
             <span
-              class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-terracotta text-sm font-bold text-white">2</span>
+              class="relative z-10 inline-flex h-9 w-9 items-center justify-center rounded-full bg-terracotta text-sm font-bold text-white shadow-sm">2</span>
             <h3 class="mt-4 text-lg font-bold text-cream">Planning</h3>
             <p class="mt-2 text-sm leading-relaxed text-cream/75">
               Menyusun strategi dan kalender konten.
             </p>
           </article>
 
-          <article class="reveal rounded-2xl border border-white/15 bg-white/5 p-6">
+          <article class="reveal relative rounded-2xl border border-white/15 bg-white/5 p-6 backdrop-blur-sm transition-colors hover:border-terracotta/60">
             <span
-              class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-terracotta text-sm font-bold text-white">3</span>
+              class="relative z-10 inline-flex h-9 w-9 items-center justify-center rounded-full bg-terracotta text-sm font-bold text-white shadow-sm">3</span>
             <h3 class="mt-4 text-lg font-bold text-cream">Production</h3>
             <p class="mt-2 text-sm leading-relaxed text-cream/75">
               Membuat desain, caption, dan video sesuai paket.
             </p>
           </article>
 
-          <article class="reveal rounded-2xl border border-white/15 bg-white/5 p-6">
+          <article class="reveal relative rounded-2xl border border-white/15 bg-white/5 p-6 backdrop-blur-sm transition-colors hover:border-terracotta/60">
             <span
-              class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-terracotta text-sm font-bold text-white">4</span>
+              class="relative z-10 inline-flex h-9 w-9 items-center justify-center rounded-full bg-terracotta text-sm font-bold text-white shadow-sm">4</span>
             <h3 class="mt-4 text-lg font-bold text-cream">Publishing &amp; Evaluation</h3>
             <p class="mt-2 text-sm leading-relaxed text-cream/75">
               Melakukan publikasi dan evaluasi performa sesuai layanan yang dipilih.
