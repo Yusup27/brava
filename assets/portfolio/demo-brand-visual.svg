@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none" role="img" aria-label="Demo konsep Brand Visual dan panduan gaya media sosial">
+  <rect width="600" height="450" fill="#EFECE6"/>
+  <rect x="52" y="48" width="496" height="354" rx="22" fill="#FAF8F5" stroke="#E2DDD5" stroke-width="2"/>
+  <text x="88" y="96" fill="#1C1B19" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Demo Brand Visual Kit</text>
+  <rect x="88" y="122" width="96" height="96" rx="16" fill="#1C1B19"/>
+  <rect x="200" y="122" width="96" height="96" rx="16" fill="#D96B38"/>
+  <rect x="312" y="122" width="96" height="96" rx="16" fill="#EFECE6" stroke="#D6CFC4"/>
+  <rect x="424" y="122" width="90" height="96" rx="16" fill="#FFFFFF" stroke="#E2DDD5"/>
+  <rect x="88" y="244" width="426" height="120" rx="16" fill="#FFFFFF" stroke="#E2DDD5"/>
+  <text x="112" y="286" fill="#1C1B19" font-family="system-ui, sans-serif" font-size="24" font-weight="700">Aa Bb Cc — Typography</text>
+  <rect x="112" y="308" width="260" height="10" rx="5" fill="#7B756D"/>
+  <rect x="112" y="328" width="180" height="10" rx="5" fill="#A69F95"/>
+</svg>

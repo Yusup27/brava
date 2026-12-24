@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none" role="img" aria-label="Demo konsep desain feed Instagram untuk UMKM kuliner">
+  <rect width="600" height="450" fill="#EFECE6"/>
+  <rect x="48" y="40" width="504" height="370" rx="20" fill="#FAF8F5" stroke="#E2DDD5" stroke-width="2"/>
+  <rect x="84" y="76" width="130" height="24" rx="12" fill="#D96B38" fill-opacity="0.16"/>
+  <text x="149" y="92" text-anchor="middle" fill="#C85A28" font-family="system-ui, sans-serif" font-size="11" font-weight="700">DEMO PLACEHOLDER</text>
+  <rect x="84" y="122" width="196" height="196" rx="16" fill="#D96B38" fill-opacity="0.12" stroke="#D96B38" stroke-opacity="0.3"/>
+  <circle cx="182" cy="204" r="46" fill="#D96B38"/>
+  <rect x="132" y="266" width="100" height="14" rx="7" fill="#1C1B19"/>
+  <rect x="308" y="122" width="208" height="90" rx="14" fill="#1C1B19"/>
+  <rect x="328" y="146" width="140" height="12" rx="6" fill="#FAF8F5"/>
+  <rect x="328" y="168" width="100" height="10" rx="5" fill="#A69F95"/>
+  <rect x="308" y="228" width="208" height="90" rx="14" fill="#FFFFFF" stroke="#E2DDD5" stroke-width="1.5"/>
+  <rect x="328" y="252" width="150" height="12" rx="6" fill="#1C1B19"/>
+  <rect x="328" y="274" width="120" height="10" rx="5" fill="#7B756D"/>
+  <text x="84" y="366" fill="#57534E" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Instagram Feed — Konsep Visual Produk Lokal</text>
+</svg>
